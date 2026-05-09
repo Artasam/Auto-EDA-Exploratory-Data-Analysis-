@@ -1,0 +1,50 @@
+# Core
+pandas
+polars
+numpy
+dask[complete]
+
+# ML
+scikit-learn
+statsmodels
+xgboost
+lightgbm
+imbalanced-learn
+
+# LLM & API
+groq
+openai
+httpx
+
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Visualization
+matplotlib
+seaborn
+plotly
+kaleido
+# Reporting
+reportlab
+jinja2
+weasyprint
+
+# Config & Utils
+pyyaml
+python-dotenv
+pydantic
+pydantic-settings
+rich
+structlog
+tenacity
+
+# Testing
+pytest
+pytest-asyncio
+
+openpyxl
+
+# Optional UI
+streamlit
